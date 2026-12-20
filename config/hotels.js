@@ -1,78 +1,39 @@
-export const HOTELS = {
-  "rainbow-towers-demo": {
-    name: "Rainbow Towers Harare",
-    location: "Harare, Zimbabwe",
-    description: "A demonstration hotel configuration for testing the SamuEl AI Receptionist.",
-    logo: "",
-    whatsapp: "+263771234567",
-    checkin: "2:00 PM",
-    checkout: "10:00 AM",
-    rooms: [
-      {
-        name: "Standard Room",
-        price: 120,
-        currency: "USD",
-        period: "per night",
-        description: "Comfortable standard accommodation"
-      },
-      {
-        name: "Deluxe Room",
-        price: 180,
-        currency: "USD",
-        period: "per night",
-        description: "Upgraded room with additional comfort"
-      },
-      {
-        name: "Executive Suite",
-        price: 250,
-        currency: "USD",
-        period: "per night",
-        description: "Spacious premium accommodation"
-      }
-    ],
-    amenities: [
-      "Free WiFi",
-      "Swimming pool",
-      "Breakfast",
-      "Secure parking",
-      "Restaurant",
-      "Conference facilities"
-    ],
-    directions: "Located in Harare, Zimbabwe. Contact reception for detailed directions.",
-    policies: [
-      "Bookings are subject to availability.",
-      "Reception must confirm all reservations.",
-      "Rates must be reconfirmed before booking."
-    ],
-    colours: {
-      primary: "#B89554",
-      secondary: "#171717",
-      background: "#FFFFFF",
-      text: "#252525"
+module.exports = {
+  hotelName: "York Lodge",
+  tagline: "Old World Charm in the Heart of Harare",
+  address: "1 York Avenue, Newlands, Harare",
+  phone: "+263 719 411541",
+  email: "admin@yorklodge.co.zw",
+  checkIn: "2:00 PM",
+  checkOut: "10:00 AM",
+  description: "York Lodge is a boutique bed and breakfast in the leafy suburb of Newlands, Harare. 21 elegant rooms with private verandas overlooking a lush garden oasis, just 5 minutes from the city centre and 15 minutes from Harare Airport.",
+  rooms: [
+    {
+      name: "Standard Double",
+      price: 140,
+      desc: "Spacious room with private veranda overlooking the garden, en-suite bathroom, WiFi, tea and coffee facilities. Breakfast included."
     },
-    greeting: "Welcome! I'm your virtual receptionist. How may I help you today?",
-    allowedOrigins: [
-      "http://localhost:3000",
-      "http://127.0.0.1:3000",
-      "https://your-hotel-domain.com"
-    ]
-  }
+    {
+      name: "Deluxe / Signature Double",
+      price: 180,
+      desc: "Larger room with four-poster bed, freestanding bath, private veranda, en-suite with bath and shower. Breakfast included."
+    },
+    {
+      name: "Family Suite",
+      price: 250,
+      desc: "Suite with lounge and kitchenette, sleeps up to 3, private veranda, en-suite. Perfect for families. Breakfast included."
+    }
+  ],
+  amenities: [
+    "Free Breakfast",
+    "2 Outdoor Pools",
+    "Free WiFi",
+    "Free Parking",
+    "Restaurant and Bar",
+    "Outdoor Gym",
+    "Library and Lounge",
+    "24hr Security",
+    "Room Service"
+  ],
+  policies: "Free cancellation up to 48 hours before check-in. Prices include breakfast. Prices are placeholders - confirm with hotel for current rates."
 };
-
-export function getHotel(hotelId) {
-  return HOTELS[hotelId] || null;
-}
-
-export function getPublicHotel(hotel) {
-  return {
-    name: hotel.name,
-    location: hotel.location,
-    logo: hotel.logo,
-    whatsapp: hotel.whatsapp,
-    checkin: hotel.checkin,
-    checkout: hotel.checkout,
-    amenities: hotel.amenities,
-    greeting: hotel.greeting,
-    colours: hotel.colours
-  };
-}

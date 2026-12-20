@@ -1,0 +1,10 @@
+{
+  "name": "samuel-ai-hotel-receptionist",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reusable AI hotel receptionist by SamuEl Holdings",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  }
+}
